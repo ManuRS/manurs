@@ -1,4 +1,10 @@
-## Hi there 👋
+### Hi, I'm Manu
+
+Computer scientist with a track record of varied interests who has worked across several fields and places throughout my career. Take computational neuroscience, radio and journalism, or the Spanish public administration, for example. A bit of everything so things never get dull.
+
+Full track record on [LinkedIn](https://linkedin.com/in/manuelrs) and [manurs.github.io](https://manurs.github.io).
+
+<!--## Hi there 👋-->
 
 <!--
 **ManuRS/manurs** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
